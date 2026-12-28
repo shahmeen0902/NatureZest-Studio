@@ -1,0 +1,41 @@
+
+# NatureZest Studio
+
+NatureZest Studio is a simple photo editing application
+inspired by my nature photography account, NatureZest.
+
+I made this project while learning Python to explore
+how programming can be used in photography.
+
+## Features
+
+- Upload photographs
+- Adjust brightness, contrast, saturation and sharpness
+- Apply simple filters
+- Compare original and edited photographs
+- Download edited images
+
+## Tools Used
+
+- Python
+- Streamlit
+- Pillow
+
+## How to Run
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## About
+
+This is my first Python project, combining my interest
+in photography with my curiosity about computer science.
